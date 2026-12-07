@@ -19,9 +19,7 @@ Engineering and Computational Mechanics at MNNIT Allahabad
 
 - 🎓 Third-year B.Tech. student at MNNIT Allahabad
 - 🌱 Building full-stack web apps and applying machine learning to real-world problems
-- 🤝 Student Relations Co-Convenor, Applied Mechanics Society, MNNIT
 - 🌍 Selected Contributor, GirlScript Summer of Code (GSSOC'26)
-- 🎤 Enjoy public speaking, extempore, and debate
 
 ## Tech Stack
 
@@ -57,11 +55,6 @@ Engineering and Computational Mechanics at MNNIT Allahabad
 
 </div>
 
-## Achievements
-
-- 🥈 2nd Position, Avishkar Competition, MNNIT (2026)
-- 🏅 Special Mention, Eloquence Speech Competition, MNNIT (2025)
-- 🚀 Participant, Google TechSprint Open Innovation Hackathon (2025)
 
 ---
 
