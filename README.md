@@ -17,7 +17,7 @@ Engineering and Computational Mechanics at MNNIT Allahabad
 
 ## About Me
 
-- 🎓 Second-year B.Tech. student at MNNIT Allahabad
+- 🎓 Third-year B.Tech. student at MNNIT Allahabad
 - 🌱 Building full-stack web apps and applying machine learning to real-world problems
 - 🤝 Student Relations Co-Convenor, Applied Mechanics Society, MNNIT
 - 🌍 Selected Contributor, GirlScript Summer of Code (GSSOC'26)
@@ -46,7 +46,7 @@ Engineering and Computational Mechanics at MNNIT Allahabad
 |---|---|---|
 | [**LeafCare Edge AI**](https://github.com/anshika602/Plant-Disease-Classification-Edge) | Edge-optimized crop leaf disease classifier (38 classes) with a bilingual English/Hindi Streamlit app | MobileNetV2, ONNX, Streamlit |
 | [**Civic Lens**](YOUR_CIVIC_LENS_REPO_URL) | AI-driven civic issue reporting platform with image classification and severity scoring | React, Tailwind, Gemini API, Supabase, Leaflet.js |
-| [**Portfolio**](https://github.com/anshika602/ANSHIKA-portfolio) | My personal portfolio website | React, Vite, Vercel |
+
 
 ## GitHub Stats
 
